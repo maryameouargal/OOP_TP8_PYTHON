@@ -1,0 +1,16 @@
+[2026-11-27 22:41:28] Ouverture du lot 'operations.csv'
+[2026-11-27 22:41:28] Ligne 1 OK : ajouter 10.0 (résultat = 10.0)
+[2026-11-27 22:41:28] Ligne 2 OK : multiplier 3.0 (résultat = 30.0)
+[2026-11-27 22:41:28] Ligne 3 OK : soustraire 4.0 (résultat = 26.0)
+[2026-11-27 22:41:28] Ligne 4 ignorée : Division par zéro impossible.
+[2026-11-27 22:41:28] Ligne 5 OK : ajouter 7.0 (résultat = 33.0)
+[2026-11-27 22:41:28] Ligne 6 ignorée : Action inconnue : 'inconnu'
+[2026-11-27 22:41:28] Fin du lot 'operations.csv' — 6 ligne(s), 2 erreur(s)
+[2026-11-27 22:41:28] Ouverture du lot 'operations.csv'
+[2026-11-27 22:41:28] Ligne 1 OK : ajouter 10.0 (résultat = 10.0)
+[2026-11-27 22:41:28] Ligne 2 OK : multiplier 3.0 (résultat = 30.0)
+[2026-11-27 22:41:28] Ligne 3 OK : soustraire 4.0 (résultat = 26.0)
+[2026-11-27 22:41:28] Ligne 4 ignorée : Division par zéro impossible.
+[2026-11-27 22:41:28] Ligne 5 OK : ajouter 7.0 (résultat = 33.0)
+[2026-11-27 22:41:28] Ligne 6 ignorée : Action inconnue : 'inconnu'
+[2026-11-27 22:41:28] Erreur pendant le traitement : RuntimeError — Crash volontaire après le lot

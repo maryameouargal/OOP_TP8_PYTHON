@@ -1,0 +1,2 @@
+Résultat : synchronisation des données terminée
+Début d'une tâche vouée à échouer
